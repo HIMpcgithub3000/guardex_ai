@@ -1,0 +1,18 @@
+# Raw multi-GB SteelDS video clips & extracted archives (exceeds GitHub 100 MB limit)
+*.mp4
+*.avi
+*.mov
+*.raw
+*.zip
+a1_yolo/
+runs_yolo26/
+steelds_kaggle_data/
+kaggle_artifacts/
+kaggle_download_tmp/
+outputs/
+
+# Standard Python / Jupyter artifacts
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store

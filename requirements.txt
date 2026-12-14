@@ -1,0 +1,9 @@
+opencv-python>=4.10.0
+numpy>=2.0.0
+pandas>=2.2.0
+matplotlib>=3.9.0
+scipy>=1.13.0
+pyyaml>=6.0.1
+ultralytics>=8.4.0
+torch>=2.4.0
+jupyter>=1.1.0
