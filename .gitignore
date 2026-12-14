@@ -6,7 +6,7 @@
 *.zip
 weights/last.pt
 a1_yolo/
-runs_yolo26/
+/runs_yolo26/
 steelds_kaggle_data/
 kaggle_download_tmp/
 outputs/
