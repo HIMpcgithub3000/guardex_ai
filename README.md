@@ -21,3 +21,11 @@ Real-time industrial computer vision pipeline built on **SteelDS** ([Zenodo 2027
    jupyter notebook guardex_local_runner.ipynb
    ```
    Running the notebook automatically detects `guardex_ai_bundle.zip` / `best.pt` and places weights into `weights/best.pt` for repeated local runs.
+
+## Trained YOLO26-seg Results (`SteelDS` `a1`, 20 Epochs on Kaggle)
+- **Weights:** `weights/best.pt` (`6.58 MB`)
+- **Box Precision / Recall:** `92.7%` / `92.0%`
+- **Box mAP@50 / mAP@50-95:** `96.4%` / `92.6%`
+- **Mask Precision / Recall:** `92.8%` / `92.0%`
+- **Mask mAP@50 / mAP@50-95:** `96.1%` / `86.0%`
+- **Plots & Curves:** `kaggle_artifacts/runs_yolo26/steelds_yolo26n_seg/results.png`, `confusion_matrix_normalized.png`, `BoxPR_curve.png`, `MaskPR_curve.png`

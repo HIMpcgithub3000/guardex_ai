@@ -1,13 +1,13 @@
-# Raw multi-GB SteelDS video clips & extracted archives (exceeds GitHub 100 MB limit)
+# Raw multi-GB SteelDS video clips & output videos (exceeds GitHub limits)
 *.mp4
 *.avi
 *.mov
 *.raw
 *.zip
+weights/last.pt
 a1_yolo/
 runs_yolo26/
 steelds_kaggle_data/
-kaggle_artifacts/
 kaggle_download_tmp/
 outputs/
 
